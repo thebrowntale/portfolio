@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heli Navadia · Portfolio</title>
+<meta name="description" content="Portfolio of Heli Navadia, B.Tech AI & ML student: projects, achievements and education.">
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@500;700;800&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav"><a class="logo script" href="#top">Heli</a>
+  <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero grid dark" id="top">
+  <span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✦</span>
+  <div class="idcard" id="idcard">
+    <svg class="clip" viewBox="0 0 60 70"><path d="M12 30V10a10 10 0 0 1 10-10h16a10 10 0 0 1 10 10v20" fill="none" stroke="#c9ccd1" stroke-width="5"/><rect x="2" y="26" width="56" height="40" rx="6" fill="#aeb2b8"/><rect x="8" y="32" width="44" height="28" rx="4" fill="#d9dce0"/></svg>
+    <div class="idtext"><h1>Creative<br>Portfolio</h1><p class="script big" id="nameScript">Heli Navadia</p><p class="type small" id="role">AI & ML student</p><div class="barcode"></div></div>
+    <img class="idphoto" src="img/heli-2.jpg" alt="Heli Navadia">
+  </div>
+  <p class="type hint">click anything with a ✦ to open its details · scroll down</p>
+</header>
+
+<section class="cream grid" id="about"><div class="wrap">
+  <h2 class="reveal">Why work with <span class="script">Heli?</span></h2>
+  <div class="notes" id="notes"></div>
+  <div class="about reveal">
+    <figure class="polaroid"><img src="img/heli-1.jpg" alt="Heli smiling"><figcaption class="script">hey, I'm Heli!</figcaption></figure>
+    <div><p class="lead" id="aboutText"></p><div class="profile" id="profile"></div></div>
+  </div>
+  <div class="chips" id="skills"></div>
+</div></section>
+
+<section class="khaki grid" id="projects"><div class="wrap">
+  <h2 class="reveal">Featured <span class="script">projects</span></h2>
+  <div class="filters" id="filters"></div>
+  <div class="cards" id="projectCards"></div>
+</div></section>
+
+<section class="cream grid" id="achievements"><div class="wrap">
+  <h2 class="reveal">Achievements <span class="script">& badges</span></h2>
+  <div class="cards" id="achCards"></div>
+</div></section>
+
+<section class="dark grid" id="education"><div class="wrap">
+  <h2 class="reveal">My <span class="script">education</span></h2>
+  <div class="timeline" id="eduList"></div>
+</div></section>
+
+<section class="khaki grid" id="contact"><div class="wrap center">
+  <h2 class="reveal">Let's <span class="script">talk</span></h2>
+  <p class="lead">Open to internships and entry-level roles. Say hello!</p>
+  <div class="contact" id="contactLinks"></div>
+</div></section>
+<footer class="type">made with care by Heli · <span id="yr"></span></footer>
+
+<div class="modal" id="modal" aria-hidden="true"><div class="sheet" role="dialog" aria-modal="true">
+  <button class="close" id="mClose" aria-label="Close">✕</button>
+  <div id="mBody"></div>
+  <div class="mnav"><button id="mPrev">← Previous</button><button id="mNext">Next →</button></div>
+</div></div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
